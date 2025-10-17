@@ -1,0 +1,13 @@
+
+body {
+	background: #181f2a;
+	color: #e5e7ef;
+}
+
+.bg-background {
+	background: #181f2a !important;
+}
+
+.text-text-main {
+	color: #e5e7ef !important;
+}
